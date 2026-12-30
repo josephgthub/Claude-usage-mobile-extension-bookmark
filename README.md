@@ -29,8 +29,15 @@ Run it again after refreshing the page.
 Unofficial and not affiliated with Anthropic. It reads undocumented data from claude.ai, so it may stop working at any time. Use at your own discretion.
 
 ## Screenshots
-<p>
-  <img src="assets/Minimized.png" alt="Minimized" width="30%">
-  
-  <img src="assets/Expanded.png" alt="Expanded" width="30%">
-</p>
+<table align="center">
+  <tr>
+    <th>Minimized</th>
+    <th></th>
+    <th>Expanded</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/Minimized.png" alt="Minimized" width="260"></td>
+    <td align="center">&nbsp;&nbsp;-->&nbsp;&nbsp;<br><sub>Click the bubble<br>to expand</sub></td>
+    <td align="center"><img src="assets/Expanded.png" alt="Expanded" width="260"></td>
+  </tr>
+</table>
