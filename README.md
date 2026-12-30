@@ -9,8 +9,9 @@ A bookmarklet that shows your Claude.ai usage in a small floating bubble.
 
 ## Create the bookmark
 1. Bookmark any page.
-2. Edit it and set the name to `usage`.
-3. Replace the URL with the code below and save. Avoid editing it again, as the URL may grow and get cut off.
+2. Go to Mobile Bookmarks from three dots.
+3. Edit the bookmark you just created and set the name to `usage` (or whatever you like).
+4. Replace the URL with the code below and save. Avoid editing it again, as the URL may grow more than the character limit and get cut off.
 
 ## Code
 ```
@@ -19,7 +20,7 @@ javascript:(function(){if(location.hostname!=="claude.ai"){alert("Please open cl
 
 ## Usage
 1. Open claude.ai.
-2. **Mobile (Android Chrome):** type `usage` in the address bar and tap the bookmark suggestion.
+2. **Mobile (Android Chrome):** type `usage` (or whatever you have set) in the address bar and tap the bookmark suggestion.
    **Laptop:** click the bookmark in the bookmarks bar.
 3. Send a message to load the numbers.
 
